@@ -1,0 +1,17 @@
+# Core dependencies
+llama-index>=0.10.0
+llama-index-llms-openai>=0.1.0
+llama-index-embeddings-openai>=0.1.0
+llama-index-graph-stores-falkordb>=0.1.0
+
+# Graph analysis and visualization
+networkx>=3.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Optional: For advanced visualizations
+# plotly>=5.15.0
+# pyvis>=0.3.0

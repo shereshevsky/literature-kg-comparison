@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-02-03T13:57:06.052527",
+  "works_analyzed": [
+    "The Iliad",
+    "Crime and Punishment",
+    "Dune"
+  ],
+  "total_entities": 3772,
+  "total_relations": 6285,
+  "output_files": {
+    "knowledge_graphs": [
+      "output/iliad_kg.json",
+      "output/crime_kg.json",
+      "output/dune_kg.json"
+    ],
+    "comparison_report": "output/comparison_report.json",
+    "visualizations": [
+      "output/visualizations/size_comparison.png",
+      "output/visualizations/structural_metrics.png",
+      "output/visualizations/entity_distribution.png",
+      "output/visualizations/relation_distribution.png",
+      "output/visualizations/radar_comparison.png",
+      "output/visualizations/degree_distribution.png",
+      "output/visualizations/graphs_comparison.png",
+      "output/visualizations/iliad_graph.png",
+      "output/visualizations/crime_graph.png",
+      "output/visualizations/dune_graph.png"
+    ]
+  },
+  "key_findings": [
+    "Crime and Punishment has the most centralized structure (degree centralization: 0.557), while The Iliad is more distributed (0.261).",
+    "Dune has the most diverse entity ontology with 9 distinct entity types.",
+    "In Crime and Punishment, 'Raskolnikov' is a dominant hub, connected to 819 other entities (55.8% of all nodes)."
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "metrics": {
+    "iliad": {
+      "work_key": "iliad",
+      "work_name": "The Iliad",
+      "basic": {
+        "node_count": 943,
+        "edge_count": 1573,
+        "entity_types": 7,
+        "relation_types": 22
+      },
+      "structure": {
+        "density": 0.00177078619304609,
+        "avg_degree": 3.3361611876988335,
+        "degree_centralization": 0.261343919713184,
+        "betweenness_centralization": 7.015715336149863e-05,
+        "avg_clustering": 0.12981563090595824,
+        "transitivity": 0.04073443181445933,
+        "reciprocity": 0.0979020979020979
+      },
+      "connectivity": {
+        "weakly_connected_components": 21,
+        "strongly_connected_components": 879,
+        "largest_wcc_size": 884,
+        "largest_scc_size": 63
+      },
+      "hubs": {
+        "max_degree_node": "Achilles",
+        "max_degree": 249,
+        "top_5_hubs": [
+          {
+            "name": "Achilles",
+            "degree": 249,
+            "label": "HERO"
+          },
+          {
+            "name": "Hector",
+            "degree": 176,
+            "label": "HERO"
+          },
+          {
+            "name": "Ulysses",
+            "degree": 82,
+            "label": "HERO"
+          },
+          {
+            "name": "Ajax",
+            "degree": 72,
+            "label": "HERO"
+          },
+          {
+            "name": "Nestor",
+            "degree": 72,
+            "label": "HERO"
+          }
+        ]
+      },
+      "distributions": {
+        "entity_types": {
+          "HERO": 254,
+          "BATTLE": 154,
+          "ARTIFACT": 184,
+          "DEITY": 46,
+          "LOCATION": 60,
+          "ARMY": 112,
+          "MORTAL": 133
+        },
+        "relation_types": {
+          "PARTICIPATES_IN": 366,
+          "POSSESSES": 219,
+          "SERVES": 22,
+          "AVENGES": 13,
+          "ALLIES_WITH": 125,
+          "INVOKES": 39,
+          "COMMANDS": 157,
+          "DISHONORS": 2,
+          "LOCATED_IN": 86,
+          "KILLS": 226,
+          "FATHER_OF": 27,
+          "RIVALS": 6,
+          "SON_OF": 42,
+          "MOURNS": 14,
+          "WOUNDS": 22,
+          "FIGHTS": 41,
+          "FAVORS": 84,
+          "MARRIED_TO": 10,
+          "GRANTS_POWER": 13,
+          "OPPOSES": 29,
+          "CAUSES": 29,
+          "MOTHER_OF": 1
+        },
+        "degree_variance": 144.59431272904965,
+        "degree_skewness": 13.530913228354136
+      }
+    },
+    "crime": {
+      "work_key": "crime",
+      "work_name": "Crime and Punishment",
+      "basic": {
+        "node_count": 1468,
+        "edge_count": 2241,
+        "entity_types": 7,
+        "relation_types": 21
+      },
+      "structure": {
+        "density": 0.0010406044700021731,
+        "avg_degree": 3.053133514986376,
+        "degree_centralization": 0.5569598004670276,
+        "betweenness_centralization": 4.005859439229539e-05,
+        "avg_clustering": 0.10009992154701641,
+        "transitivity": 0.004949920201777434,
+        "reciprocity": 0.05176260597947345
+      },
+      "connectivity": {
+        "weakly_connected_components": 13,
+        "strongly_connected_components": 1422,
+        "largest_wcc_size": 1441,
+        "largest_scc_size": 43
+      },
+      "hubs": {
+        "max_degree_node": "Raskolnikov",
+        "max_degree": 819,
+        "top_5_hubs": [
+          {
+            "name": "Raskolnikov",
+            "degree": 819,
+            "label": "PROTAGONIST"
+          },
+          {
+            "name": "Svidrigaïlov",
+            "degree": 173,
+            "label": "PROTAGONIST"
+          },
+          {
+            "name": "Katerina Ivanovna",
+            "degree": 117,
+            "label": "CHARACTER"
+          },
+          {
+            "name": "Sonia",
+            "degree": 113,
+            "label": "CHARACTER"
+          },
+          {
+            "name": "Razumihin",
+            "degree": 107,
+            "label": "CHARACTER"
+          }
+        ]
+      },
+      "distributions": {
+        "entity_types": {
+          "PROTAGONIST": 8,
+          "PSYCHOLOGICAL_STATE": 1065,
+          "CHARACTER": 173,
+          "LOCATION": 147,
+          "OBJECT": 15,
+          "IDEA": 58,
+          "EVENT": 2
+        },
+        "relation_types": {
+          "EXPERIENCES": 1669,
+          "MURDERS": 11,
+          "CONFESSES_TO": 12,
+          "VISITS": 57,
+          "FLEES_TO": 22,
+          "LIVES_IN": 109,
+          "FAMILY_OF": 69,
+          "LOVES": 29,
+          "BELIEVES_IN": 37,
+          "REJECTS": 25,
+          "CONCEALS": 15,
+          "FEARS": 6,
+          "FRIEND_OF": 100,
+          "OBSESSES_OVER": 3,
+          "MANIPULATES": 40,
+          "JUDGES": 12,
+          "REDEEMS": 1,
+          "SUPPORTS": 18,
+          "SUSPECTS": 3,
+          "INVESTIGATES": 2,
+          "TRIGGERS": 1
+        },
+        "degree_variance": 524.580283096638,
+        "degree_skewness": 31.40033695772792
+      }
+    },
+    "dune": {
+      "work_key": "dune",
+      "work_name": "Dune",
+      "basic": {
+        "node_count": 1349,
+        "edge_count": 1893,
+        "entity_types": 9,
+        "relation_types": 23
+      },
+      "structure": {
+        "density": 0.0010409953080972166,
+        "avg_degree": 2.8065233506300964,
+        "degree_centralization": 0.4421937749345176,
+        "betweenness_centralization": 4.4884987951516134e-05,
+        "avg_clustering": 0.11171451823869155,
+        "transitivity": 0.009987822584422275,
+        "reciprocity": 0.07923930269413629
+      },
+      "connectivity": {
+        "weakly_connected_components": 5,
+        "strongly_connected_components": 1290,
+        "largest_wcc_size": 1340,
+        "largest_scc_size": 60
+      },
+      "hubs": {
+        "max_degree_node": "Paul Atreides",
+        "max_degree": 598,
+        "top_5_hubs": [
+          {
+            "name": "Paul Atreides",
+            "degree": 598,
+            "label": "CHARACTER"
+          },
+          {
+            "name": "Lady Jessica",
+            "degree": 387,
+            "label": "CHARACTER"
+          },
+          {
+            "name": "Kynes",
+            "degree": 94,
+            "label": "CHARACTER"
+          },
+          {
+            "name": "Duke Leto Atreides",
+            "degree": 84,
+            "label": "CHARACTER"
+          },
+          {
+            "name": "Baron Vladimir Harkonnen",
+            "degree": 69,
+            "label": "CHARACTER"
+          }
+        ]
+      },
+      "distributions": {
+        "entity_types": {
+          "TITLE": 98,
+          "LOCATION": 160,
+          "CONCEPT": 791,
+          "CHARACTER": 126,
+          "FACTION": 62,
+          "RITUAL": 85,
+          "PROPHECY": 19,
+          "CREATURE": 2,
+          "RESOURCE": 6
+        },
+        "relation_types": {
+          "INHABITS": 206,
+          "CHILD_OF": 23,
+          "HOLDS_TITLE": 120,
+          "PROPHESIES": 8,
+          "POSSESSES_ABILITY": 578,
+          "AWAKENS_TO": 313,
+          "LEADS": 69,
+          "PRODUCES": 4,
+          "SERVES": 114,
+          "ALLIES_WITH": 72,
+          "OPPOSES": 103,
+          "PERFORMS": 95,
+          "TRAINS_IN": 2,
+          "MONOPOLIZES": 5,
+          "CONTROLS": 1,
+          "WAGES_WAR": 3,
+          "PLOTS_AGAINST": 1,
+          "PARENT_OF": 48,
+          "RULES": 85,
+          "BETRAYS": 15,
+          "ASSASSINATES": 9,
+          "FULFILLS": 18,
+          "DEPENDS_ON": 1
+        },
+        "degree_variance": 408.037437060436,
+        "degree_skewness": 24.30125532221739
+      }
+    }
+  },
+  "comparisons": {
+    "size_comparison": {
+      "iliad": {
+        "nodes": 943,
+        "edges": 1573
+      },
+      "crime": {
+        "nodes": 1468,
+        "edges": 2241
+      },
+      "dune": {
+        "nodes": 1349,
+        "edges": 1893
+      }
+    },
+    "density_comparison": {
+      "iliad": 0.00177078619304609,
+      "crime": 0.0010406044700021731,
+      "dune": 0.0010409953080972166
+    },
+    "centralization_comparison": {
+      "iliad": {
+        "degree": 0.261343919713184,
+        "betweenness": 7.015715336149863e-05
+      },
+      "crime": {
+        "degree": 0.5569598004670276,
+        "betweenness": 4.005859439229539e-05
+      },
+      "dune": {
+        "degree": 0.4421937749345176,
+        "betweenness": 4.4884987951516134e-05
+      }
+    },
+    "clustering_comparison": {
+      "iliad": {
+        "avg_clustering": 0.12981563090595824,
+        "transitivity": 0.04073443181445933
+      },
+      "crime": {
+        "avg_clustering": 0.10009992154701641,
+        "transitivity": 0.004949920201777434
+      },
+      "dune": {
+        "avg_clustering": 0.11171451823869155,
+        "transitivity": 0.009987822584422275
+      }
+    },
+    "type_diversity": {
+      "iliad": {
+        "entity_types": 7,
+        "relation_types": 22
+      },
+      "crime": {
+        "entity_types": 7,
+        "relation_types": 21
+      },
+      "dune": {
+        "entity_types": 9,
+        "relation_types": 23
+      }
+    },
+    "hub_dominance": {
+      "iliad": {
+        "max_hub": "Achilles",
+        "max_degree": 249,
+        "hub_ratio": 0.264050901378579
+      },
+      "crime": {
+        "max_hub": "Raskolnikov",
+        "max_degree": 819,
+        "hub_ratio": 0.5579019073569482
+      },
+      "dune": {
+        "max_hub": "Paul Atreides",
+        "max_degree": 598,
+        "hub_ratio": 0.44329132690882134
+      }
+    },
+    "connectivity": {
+      "iliad": {
+        "weakly_connected_components": 21,
+        "largest_component_ratio": 0.9374337221633086,
+        "reciprocity": 0.0979020979020979
+      },
+      "crime": {
+        "weakly_connected_components": 13,
+        "largest_component_ratio": 0.9816076294277929,
+        "reciprocity": 0.05176260597947345
+      },
+      "dune": {
+        "weakly_connected_components": 5,
+        "largest_component_ratio": 0.9933283914010378,
+        "reciprocity": 0.07923930269413629
+      }
+    }
+  },
+  "insights": [
+    {
+      "category": "structure",
+      "finding": "Crime and Punishment has the most centralized structure (degree centralization: 0.557), while The Iliad is more distributed (0.261).",
+      "interpretation": "Higher centralization suggests the narrative revolves around fewer central characters/concepts, while lower centralization indicates a more ensemble or systems-based narrative structure."
+    },
+    {
+      "category": "ontology",
+      "finding": "Dune has the most diverse entity ontology with 9 distinct entity types.",
+      "interpretation": "Greater type diversity often correlates with more complex worldbuilding or multi-layered narrative systems."
+    },
+    {
+      "category": "character",
+      "finding": "In Crime and Punishment, 'Raskolnikov' is a dominant hub, connected to 819 other entities (55.8% of all nodes).",
+      "interpretation": "This character/concept serves as the narrative's gravitational center."
+    },
+    {
+      "category": "character",
+      "finding": "In Dune, 'Paul Atreides' is a dominant hub, connected to 598 other entities (44.3% of all nodes).",
+      "interpretation": "This character/concept serves as the narrative's gravitational center."
+    },
+    {
+      "category": "community",
+      "finding": "The Iliad has the highest clustering coefficient (0.130), indicating more tightly-knit subgroups.",
+      "interpretation": "Higher clustering suggests distinct communities or factions with dense internal relationships."
+    }
+  ]
+}
